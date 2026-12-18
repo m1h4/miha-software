@@ -51,6 +51,7 @@
   "assets_sha256": {
     "downloads/Analyzed.exe": "33171da246364a5486044949c258da08c27bdcdd353385f5051cb2aaef427267",
     "downloads/AudioAnalyzer.zip": "14432a948f70e8c2ce56cda0df982d3ccdb194fa947bff8e7a5f8f4a75f075aa",
+    "downloads/Insomnia-1.0.zip": "2ed9db10cc0f39cad905d34f20950ee9e249293568de18850e1d987244cf0e6b",
     "downloads/kurve.zip": "c3134783f836b1f75161c8e38291f57383095bfca1b5aa487c1f621dea3a8c68",
     "favicon.ico": "45c41d4fbcf7aa866bb2dc6cdf9468af4e8a96748e9992e644de8ecf8889ff6d",
     "icons/android-icon-144x144.png": "d291c5874fbdb2668e33dacc758217bda4283e778d956af9353bbc7b47eb55a2",
@@ -185,8 +186,8 @@
     "insomnia": {
       "platform": "mac",
       "email": "support@mihasoftware.com",
+      "download": "/downloads/Insomnia-1.0.zip",
       "en": {
-        "store": null,
         "screenshots": [
           {
             "light": "menu-light",
@@ -195,7 +196,6 @@
         ]
       },
       "hr": {
-        "store": null,
         "screenshots": [
           {
             "light": "menu-light",

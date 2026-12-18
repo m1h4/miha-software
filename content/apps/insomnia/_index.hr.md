@@ -4,10 +4,11 @@ linkTitle: "Insomnia"
 description: "Dok preuzimate veliku datoteku ili izrađujete sigurnosnu kopiju, Mac može ostati budan i sa zatvorenim poklopcem. Zaslon možete isključiti zasebno."
 date: "2026-12-18T00:00:00+01:00"
 params:
-  availabilitylabel: "U pripremi"
+  availabilitylabel: "Besplatno · macOS 26.5 ili noviji"
+  downloadlabel: "Preuzmite za Mac (ZIP)"
   headline: "Insomnia · Mac"
   intro: "Na traci s izbornicima odaberite Disable Sleep kako bi Mac ostao budan dok izrađuje sigurnosnu kopiju. Možete zatvoriti poklopac ili odspojiti vanjski zaslon i vratiti se kad sve bude gotovo."
-  releasestatus: "Insomnia 1.0 zahtijeva macOS 26.5 ili noviji. Aplikacija još nije dostupna za preuzimanje."
+  releasestatus: "Insomnia 1.0 je besplatna. Radi na Mac računalima s Appleovim ili Intelovim procesorom i sustavom macOS 26.5 ili novijim."
   screenshots:
     - src: images/menu-light.png
       dark: images/menu-dark.png

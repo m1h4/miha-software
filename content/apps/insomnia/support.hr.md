@@ -7,6 +7,10 @@ params:
   eyebrow: "Insomnia · Mac"
 ---
 
+## Instalacija
+
+Otvorite ZIP datoteku, povucite aplikaciju Insomnia u mapu Aplikacije i pokrenite je iz te mape. Ista verzija radi na Mac računalima s Appleovim ili Intelovim procesorom i sustavom macOS 26.5 ili novijim.
+
 ## Gdje se nalazi Insomnia?
 
 Kliknite mjesec ili oko na traci s izbornicima. Izbornik je na engleskom jeziku. Ako želite da se Insomnia pokrene pri svakoj prijavi, uključite **Launch at Login**.

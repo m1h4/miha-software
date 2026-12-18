@@ -7,6 +7,10 @@ params:
   eyebrow: "Insomnia · Mac"
 ---
 
+## Install Insomnia
+
+Open the ZIP file, drag Insomnia to your Applications folder, then open it from there. The same download works on Apple silicon and Intel Macs running macOS 26.5 or later.
+
 ## Where is Insomnia?
 
 Insomnia runs in the menu bar. Click the moon or the eye to open the menu. Choose **Launch at Login** if you want Insomnia to start when you sign in.

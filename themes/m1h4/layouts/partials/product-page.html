@@ -19,7 +19,11 @@
         <header class="page-header">
             <h1 class="label">{{ $page.Params.headline | default $page.Title }}</h1>
             <p class="lead">{{ $page.Params.intro }}</p>
-            {{ with $page.Params.storeurl | default $shared.Params.storeurl }}<p><a class="button store-button" href="{{ . }}">{{ $page.Params.storelabel }}</a></p>{{ end }}
+            {{ with $shared.Params.download }}
+            <p><a class="button download-button" href="{{ . }}" download>{{ $page.Params.downloadlabel }}</a></p>
+            {{ else with $page.Params.storeurl | default $shared.Params.storeurl }}
+            <p><a class="button store-button" href="{{ . }}">{{ $page.Params.storelabel }}</a></p>
+            {{ end }}
             <p class="note">{{ $page.Params.releasestatus }}</p>
         </header>
         {{ $desktop := cond (eq $shared.Params.platform "mac") "min(37vw, 380px)" "280px" }}

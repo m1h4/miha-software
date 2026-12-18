@@ -6,11 +6,13 @@ date: "2026-12-18T00:00:00+01:00"
 weight: 5
 params:
   platform: mac
-  availabilitylabel: "In preparation"
+  availabilitylabel: "Free download · macOS 26.5 or later"
+  download: "/downloads/Insomnia-1.0.zip"
+  downloadlabel: "Download for Mac (ZIP)"
   icon: images/icon.png
   headline: "Insomnia · Mac"
   intro: "Choose Disable Sleep in the menu bar to keep your Mac awake while a backup runs. You can close the lid or disconnect your monitor and come back when it’s done."
-  releasestatus: "Insomnia 1.0 requires macOS 26.5 or later. It isn’t available to download yet."
+  releasestatus: "Insomnia 1.0 is free for Macs with Apple silicon or Intel processors running macOS 26.5 or later."
   screenshots:
     - src: images/menu-light.png
       dark: images/menu-dark.png
