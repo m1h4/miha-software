@@ -15,14 +15,19 @@
         </ul>
     </nav>
     {{ if $page.IsSection }}
-    <article class="product-landing">
+    <article class="product-landing" data-platform="{{ $shared.Params.platform }}">
         <header class="page-header">
             <h1 class="label">{{ $page.Params.headline | default $page.Title }}</h1>
             <p class="lead">{{ $page.Params.intro }}</p>
-            {{ with $page.Params.storeurl | default $shared.Params.storeurl }}<p><a class="button store-button" href="{{ . }}">{{ $page.Params.storelabel }}</a></p>{{ end }}
+            {{ with $shared.Params.download }}
+            <p><a class="button download-button" href="{{ . }}" download>{{ $page.Params.downloadlabel }}</a></p>
+            {{ else with $page.Params.storeurl | default $shared.Params.storeurl }}
+            <p><a class="button store-button" href="{{ . }}">{{ $page.Params.storelabel }}</a></p>
+            {{ end }}
             <p class="note">{{ $page.Params.releasestatus }}</p>
         </header>
-        {{ partial "screenshot-gallery" (dict "page" $page "sizes" "(max-width: 400px) calc(100vw - 32px), (max-width: 700px) 92vw, 280px") }}
+        {{ $desktop := cond (eq $shared.Params.platform "mac") "min(37vw, 380px)" "280px" }}
+        {{ partial "screenshot-gallery" (dict "page" $page "sizes" (printf "(max-width: 400px) calc(100vw - 32px), (max-width: 700px) 92vw, %s" $desktop)) }}
         <div class="page-body"><div class="prose">{{ $page.Content }}</div></div>
     </article>
     {{ else }}

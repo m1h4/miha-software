@@ -10,14 +10,14 @@ Run `./scripts/hugo server --disableFastRender` and open the local URL it prints
 
 Each current app owns one folder under `content/apps/`. For example, Radio has `_index.md`, `support.md`, and `privacy.md` for English, matching `_index.hr.md`, `support.hr.md`, and `privacy.hr.md` for Croatian, and an `images/` directory. Edit the matching Markdown file when the app changes. URLs follow the content tree, with Croatian under `/hr/`.
 
-To add a fifth app, run:
+To add an app, run:
 
 ```sh
 ./scripts/hugo new content --kind product apps/example-player
 ```
 
-1. Fill in the six generated Markdown files. The English landing owns the catalogue weight, platform, availability, icon path, and optional `supportemail` override. The footer and the `contact-email` shortcode use the site address by default. Set `params.storeurl` on the English landing when a listing is public, and set `storelabel` in each language. Override `storeurl` on the Croatian landing if the listing has a localized URL.
-2. Set `platform` to `appleMobile` or `android` to place the card in its homepage section. Cards keep their catalogue weight within each section. The card shows the translated availability, with an optional localized `availabilitylabel` for custom wording. Put the icon and actual screenshots under `images/`. In each language’s landing, list the captures under `params.screenshots` in display order. Each entry has a `src` and localized `alt`, with optional `dark` and `caption`. Hugo creates responsive WebP images for the card and detail page. A single capture needs no pager.
+1. Fill in the six generated Markdown files. The English landing owns the catalogue weight, platform, availability, icon path, and optional `supportemail` override. The footer and the `contact-email` shortcode use the site address by default. Set `params.storeurl` on the English landing when a listing is public, and set `storelabel` in each language. Override `storeurl` on the Croatian landing if the listing has a localized URL. For direct distribution, put the verified file under `static/downloads/`, set `params.download` on the English landing to its site path, and provide `downloadlabel` in both languages. Pin the download URL and SHA-256 in `tests/site-contract.json`.
+2. Set `platform` to `appleMobile`, `android` or `mac` to place the card in its homepage section. Cards keep their catalogue weight within each section. The card shows the translated availability, with an optional localized `availabilitylabel` for custom wording. Put the icon and actual screenshots under `images/`. In each language’s landing, list the captures under `params.screenshots` in display order. Each entry has a `src` and localized `alt`, with optional `dark` and `caption`. Hugo creates responsive WebP images for the card and detail page. A single capture needs no pager.
 3. Preview drafts with `./scripts/hugo server --buildDrafts --disableFastRender`. Remove the `cascade.draft` setting from both landing files when all six pages are ready. Run both validations below. Hugo builds the catalogues, support directories, product navigation, language links, and sitemaps automatically.
 
 The homepage and About also have English and Croatian Markdown files. Interface strings live in `i18n/en.toml` and `i18n/hr.toml`. The archive at `content/apps/archive/` contains the English historical releases. Their explicit public URLs, original files under `static/downloads/` and `static/screenshots/`, and compatibility notes are part of the published site.

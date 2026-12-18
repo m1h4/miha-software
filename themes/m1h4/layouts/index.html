@@ -4,7 +4,7 @@
         <h1 id="apps-heading">{{ .Title }}</h1>
     </header>
     {{ $products := partial "current-products" hugo.Sites.Default }}
-    {{ range $platform := slice "appleMobile" "android" }}
+    {{ range $platform := slice "appleMobile" "android" "mac" }}
     {{ with where $products "Params.platform" $platform }}
     <section aria-labelledby="{{ $platform }}-heading">
         <h2 id="{{ $platform }}-heading" class="label">{{ T $platform }}</h2>

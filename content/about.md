@@ -6,7 +6,7 @@ showdescription: false
 
 I'm Marko Mihovilić, a software engineer in Zagreb, Croatia. Miha Software is where I share the apps I build.
 
-I like making small, useful things and understanding how they work. The collection includes current apps for Android and iPhone, and a few older Windows projects from over the years.
+I like making small, useful things and understanding how they work. The collection includes current apps for Mac, iPhone, iPad, and Android, along with a few older Windows projects.
 
 ## Get in touch
 

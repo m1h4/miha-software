@@ -251,9 +251,15 @@ def check_catalogues(directory, documents, destination, contract, require):
                 continue
             check_gallery(root, slug, card, landing, release.get(locale, {}).get("screenshots", []), require)
             if release:
-                button = landing.find(".//a[@class='button store-button']")
-                require(button is not None and button.get("href") == release[locale]["store"],
-                        "Incorrect store link: " + root)
+                store = landing.find(".//a[@class='button store-button']")
+                download = landing.find(".//a[@class='button download-button']")
+                if "download" in release:
+                    require(store is None and download is not None and "download" in download.attrib
+                            and download.get("href") == release["download"] and bool(download.text),
+                            "Incorrect direct download: " + root)
+                else:
+                    require(download is None and store is not None and store.get("href") == release[locale]["store"],
+                            "Incorrect store link: " + root)
     require(orders[0] == orders[1], "Catalogue order differs by language")
 
 
@@ -292,6 +298,8 @@ def check_archive(directory, documents, destination, contract, require):
     archive = documents[destination("/apps/archive/")].findall(".//a[@class='app-link']")
     downloads = {}
     for file, page in documents.items():
+        if page.find(".//article[@class='product-landing']") is not None:
+            continue
         button = page.find(".//a[@class='button download-button']")
         if button is not None:
             route = "/" + file.relative_to(directory).as_posix().removesuffix("index.html")
