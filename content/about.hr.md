@@ -6,7 +6,7 @@ showdescription: false
 
 Zovem se Marko Mihovilić i softverski sam inženjer iz Zagreba. Na ovim stranicama objavljujem aplikacije koje izrađujem.
 
-Volim izrađivati male, korisne stvari i istraživati kako rade. Ovdje možete pronaći moje aplikacije za Android i iPhone te nekoliko starijih projekata za Windows.
+Volim izrađivati male, korisne stvari i istraživati kako rade. Ovdje možete pronaći moje aplikacije za Mac, iPhone, iPad i Android te nekoliko starijih projekata za Windows.
 
 ## Javite se
 

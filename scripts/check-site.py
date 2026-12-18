@@ -252,8 +252,12 @@ def check_catalogues(directory, documents, destination, contract, require):
             check_gallery(root, slug, card, landing, release.get(locale, {}).get("screenshots", []), require)
             if release:
                 button = landing.find(".//a[@class='button store-button']")
-                require(button is not None and button.get("href") == release[locale]["store"],
-                        "Incorrect store link: " + root)
+                target = release[locale]["store"]
+                if target is None:
+                    require(button is None, "Unexpected store link: " + root)
+                else:
+                    require(button is not None and button.get("href") == target,
+                            "Incorrect store link: " + root)
     require(orders[0] == orders[1], "Catalogue order differs by language")
 
 

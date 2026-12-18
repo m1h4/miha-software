@@ -85,12 +85,13 @@ figure { margin: 0; }
 /* Product landing: the screenshot spans the introduction and feature sections. */
 .product-landing {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 280px;
+    grid-template-columns: minmax(0, 1fr) var(--shot, 280px);
     grid-template-rows: auto 1fr;
     grid-template-areas: "intro shot" "details shot";
     align-items: start;
     gap: var(--s4) var(--s5);
 }
+.product-landing[data-platform="mac"] { --shot: min(40%, 380px); }
 .product-landing > .page-header { grid-area: intro; margin: 0; }
 .product-landing > .shot { grid-area: shot; }
 .product-landing > .page-body { grid-area: details; padding-top: var(--s3); }
@@ -127,6 +128,9 @@ section + section { margin-top: var(--s4); }
 
 @media (min-width: 701px) {
     .app-card .app-link::after { content: ''; position: absolute; inset: 0; }
+    .app-card:only-child { flex-direction: row; }
+    .app-card:only-child .app-link { display: grid; align-items: center; flex: 1; }
+    .app-card:only-child .card-art { width: min(45%, 420px); }
     .card-art { padding: var(--s3); }
     .card-art .gallery-track { align-items: center; justify-content: center; gap: var(--s2); overflow: visible; scroll-snap-type: none; }
     .card-art .gallery-slide { flex: 0 1 auto; }

@@ -1,4 +1,4 @@
 ---
 title: Moje aplikacije
-description: Aplikacije Marka Mihovilića za Android, iPhone i iPad. Istražite aplikacije, pronađite podršku i pregledajte starije projekte.
+description: Aplikacije Marka Mihovilića za Mac, iPhone, iPad i Android. Istražite aplikacije, pronađite podršku i pregledajte starije projekte.
 ---

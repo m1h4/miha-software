@@ -11,6 +11,9 @@
     "/apps/events/",
     "/apps/events/privacy/",
     "/apps/events/support/",
+    "/apps/insomnia/",
+    "/apps/insomnia/privacy/",
+    "/apps/insomnia/support/",
     "/apps/kurve/",
     "/apps/photo-resize/",
     "/apps/photo-resize/privacy/",
@@ -26,6 +29,9 @@
     "/hr/apps/events/",
     "/hr/apps/events/privacy/",
     "/hr/apps/events/support/",
+    "/hr/apps/insomnia/",
+    "/hr/apps/insomnia/privacy/",
+    "/hr/apps/insomnia/support/",
     "/hr/apps/photo-resize/",
     "/hr/apps/photo-resize/privacy/",
     "/hr/apps/photo-resize/support/",
@@ -172,6 +178,28 @@
           {
             "light": "agenda-phone-hr-light",
             "dark": "agenda-phone-hr-dark"
+          }
+        ]
+      }
+    },
+    "insomnia": {
+      "platform": "mac",
+      "email": "support@mihasoftware.com",
+      "en": {
+        "store": null,
+        "screenshots": [
+          {
+            "light": "menu-light",
+            "dark": "menu-dark"
+          }
+        ]
+      },
+      "hr": {
+        "store": null,
+        "screenshots": [
+          {
+            "light": "menu-light",
+            "dark": "menu-dark"
           }
         ]
       }
